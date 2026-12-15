@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistem Informasi Penjadwalan Penggunaan Ruang Laboratorium PSDKU PNUP Kolaka.">
+  <title>LabSchedule — PSDKU PNUP Kolaka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="LabSchedule beranda">
+      <span class="brand-mark">L<span>+</span></span>
+      <span><strong>LabSchedule</strong><small>PSDKU PNUP KOLAKA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#beranda">Beranda</a><a href="#laboratorium">Laboratorium</a><a href="#alur">Alur Penggunaan</a>
+      <a class="button button-small" href="#ajukan">Ajukan Jadwal <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> SISTEM INFORMASI LABORATORIUM</div>
+        <h1>Atur jadwal lab jadi lebih <em>mudah dan terarah.</em></h1>
+        <p>Temukan informasi ruang laboratorium dan ajukan jadwal penggunaan dalam satu tempat. Membantu aktivitas praktikum dan kegiatan akademik di PSDKU PNUP Kolaka berjalan lebih tertib.</p>
+        <div class="hero-actions"><a class="button" href="#ajukan">Ajukan Penggunaan <span>→</span></a><a class="text-link" href="#jadwal">Lihat jadwal <span>↓</span></a></div>
+        <div class="hero-meta"><div class="avatar-stack"><span>01</span><span>02</span><span>03</span></div><span>Informasi jadwal terpusat<br><b>untuk civitas akademika</b></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="schedule-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>JADWAL LABORATORIUM</span><span class="live-pill">● DEMO</span></div>
+          <div class="window-heading"><div><small>RINGKASAN HARI INI</small><h3>Jadwal penggunaan</h3></div><div class="date-chip">Senin<br><b>15 Des</b></div></div>
+          <div class="mini-calendar"><span>WAKTU</span><span>LAB KOMPUTER</span><span>LAB JARINGAN</span></div>
+          <div class="calendar-row"><b>08.00</b><span class="slot slot-green">Praktikum Web</span><span class="slot slot-muted">Tersedia</span></div>
+          <div class="calendar-row"><b>10.00</b><span class="slot slot-muted">Tersedia</span><span class="slot slot-orange">Praktikum Jaringan</span></div>
+          <div class="calendar-row"><b>13.00</b><span class="slot slot-green">Kelas Basis Data</span><span class="slot slot-muted">Tersedia</span></div>
+          <div class="window-foot"><span><i class="legend green"></i> Terjadwal</span><span><i class="legend grey"></i> Kosong</span><span><i class="legend orange"></i> Menunggu</span></div>
+        </div>
+        <div class="floating-note"><span class="note-icon">✓</span><span><b>Lebih terorganisir</b><small>Jadwal dalam satu sistem</small></span></div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="stats-strip section-wrap">
+      <div><strong id="statRooms">3</strong><span>Contoh ruang lab</span></div><div><strong id="statBookings">0</strong><span>Pengajuan tersimpan</span></div><div><strong>24/7</strong><span>Akses informasi online</span></div><div class="stats-note">Satu sistem untuk mendukung<br><b>pengelolaan jadwal yang rapi.</b></div>
+    </section>
+
+    <section class="section-wrap section-space" id="laboratorium">
+      <div class="section-heading"><div><div class="eyebrow">FASILITAS</div><h2>Ruang laboratorium</h2></div><p>Kenali ruang yang tersedia sebelum mengajukan jadwal penggunaan.</p></div>
+      <div class="room-grid" id="roomGrid">
+        <article class="room-card"><div class="room-art art-computer"><span>01</span><div class="art-screen">⌘</div></div><div class="room-info"><div class="room-topline"><span class="tag">Komputer</span><span class="availability">Contoh data</span></div><h3>Laboratorium Komputer</h3><p>Ruang praktikum komputer dan pengembangan aplikasi.</p><div class="room-details"><span>▦ Kapasitas: 30 orang</span><span>◷ Sesuai jadwal</span></div></div></article>
+        <article class="room-card"><div class="room-art art-network"><span>02</span><div class="network-art">⌁</div></div><div class="room-info"><div class="room-topline"><span class="tag">Jaringan</span><span class="availability">Contoh data</span></div><h3>Laboratorium Jaringan</h3><p>Ruang praktik jaringan komputer dan konfigurasi perangkat.</p><div class="room-details"><span>▦ Kapasitas: 24 orang</span><span>◷ Sesuai jadwal</span></div></div></article>
+        <article class="room-card"><div class="room-art art-electro"><span>03</span><div class="circuit-art">＋</div></div><div class="room-info"><div class="room-topline"><span class="tag">Elektronika</span><span class="availability">Contoh data</span></div><h3>Laboratorium Elektronika</h3><p>Ruang kegiatan praktik dasar elektronika dan pengukuran.</p><div class="room-details"><span>▦ Kapasitas: 20 orang</span><span>◷ Sesuai jadwal</span></div></div></article>
+      </div>
+      <p class="helper-note">Nama ruang, kapasitas, dan fasilitas di atas adalah data contoh. Admin dapat menyesuaikannya dengan kondisi kampus.</p>
+    </section>
+
+    <section class="schedule-section" id="jadwal">
+      <div class="section-wrap section-space">
+        <div class="section-heading"><div><div class="eyebrow">TRANSPARANSI INFORMASI</div><h2>Jadwal penggunaan</h2></div><p>Lihat pengajuan yang telah disetujui atau jadwal contoh yang tersedia.</p></div>
+        <div class="schedule-panel"><div class="schedule-panel-head"><div><h3>Daftar jadwal laboratorium</h3><p>Data jadwal yang tersimpan pada perangkat ini.</p></div><label class="filter-label">Filter ruang <select id="scheduleFilter"><option value="all">Semua ruang</option></select></label></div>
+          <div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Waktu</th><th>Ruang</th><th>Kegiatan</th><th>Status</th></tr></thead><tbody id="scheduleBody"><tr><td colspan="5" class="empty-cell">Belum ada jadwal yang ditampilkan. Jadwal demo dapat ditambahkan melalui dashboard admin.</td></tr></tbody></table></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-space" id="alur">
+      <div class="section-heading"><div><div class="eyebrow">CARA PENGGUNAAN</div><h2>Pengajuan dalam tiga langkah</h2></div><p>Proses yang sederhana membantu pengguna mengajukan kebutuhan ruang dengan jelas.</p></div>
+      <div class="steps-grid"><article><span>01</span><div class="step-icon">⌕</div><h3>Pilih ruang</h3><p>Lihat daftar laboratorium dan jadwal penggunaan yang tersedia.</p></article><article><span>02</span><div class="step-icon">▤</div><h3>Isi pengajuan</h3><p>Lengkapi tanggal, waktu, kegiatan, dan identitas pemohon.</p></article><article><span>03</span><div class="step-icon">✓</div><h3>Tunggu konfirmasi</h3><p>Admin memeriksa pengajuan dan memperbarui status jadwal.</p></article></div>
+    </section>
+
+    <section class="request-section" id="ajukan"><div class="section-wrap request-layout">
+      <div class="request-copy"><div class="eyebrow">FORM PENGGUNAAN</div><h2>Butuh ruang untuk kegiatan akademik?</h2><p>Isi formulir berikut untuk mengirim pengajuan penggunaan laboratorium. Pengajuan tersimpan sebagai data demo pada browser ini.</p><div class="request-tip"><span>i</span><p>Pengajuan belum otomatis disetujui. Silakan koordinasikan dengan pengelola laboratorium sesuai prosedur kampus.</p></div></div>
+      <form class="request-form" id="bookingForm">
+        <div class="form-title"><h3>Formulir pengajuan</h3><span>* Wajib diisi</span></div>
+        <div class="form-row"><label>Nama pemohon *<input name="name" required maxlength="80" placeholder="Nama lengkap"></label><label>NIM / NIP *<input name="identity" required maxlength="30" placeholder="Nomor identitas"></label></div>
+        <label>Ruang laboratorium *<select name="room" id="bookingRoom" required><option value="">Pilih ruang</option></select></label>
+        <div class="form-row"><label>Tanggal penggunaan *<input type="date" name="date" id="bookingDate" required></label><label>Jumlah peserta<input type="number" name="participants" min="1" max="100" placeholder="Contoh: 25"></label></div>
+        <div class="form-row"><label>Waktu mulai *<input type="time" name="start" required></label><label>Waktu selesai *<input type="time" name="end" required></label></div>
+        <label>Keperluan / nama kegiatan *<textarea name="purpose" rows="3" required maxlength="180" placeholder="Jelaskan kegiatan yang akan dilakukan"></textarea></label>
+        <button class="button button-submit" type="submit">Kirim pengajuan <span>→</span></button>
+        <p class="form-feedback" id="bookingFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+
+    <section class="updates-section section-wrap section-space"><div class="section-heading"><div><div class="eyebrow">INFORMASI TERBARU</div><h2>Pengumuman & informasi</h2></div><p>Informasi dari pengelola laboratorium ditampilkan di sini.</p></div><div class="updates-grid" id="publicPosts"><article class="update-card"><span class="tag">Informasi</span><small>Contoh informasi</small><h3>Selamat datang di LabSchedule</h3><p>Gunakan sistem ini untuk melihat informasi ruang dan mengajukan jadwal penggunaan laboratorium.</p></article></div></section>
+  </main>
+  <footer class="site-footer"><div class="section-wrap footer-main"><div class="brand footer-brand"><span class="brand-mark">L<span>+</span></span><span><strong>LabSchedule</strong><small>PSDKU PNUP KOLAKA</small></span></div><p>Sistem informasi penjadwalan penggunaan ruang laboratorium berbasis web.</p><div class="footer-links"><a href="#beranda">Beranda</a><a href="#laboratorium">Laboratorium</a><a href="#ajukan">Ajukan jadwal</a><a href="admin.html">Dashboard admin ↗</a></div></div><div class="section-wrap footer-bottom"><span>© 2026 LabSchedule · PSDKU PNUP Kolaka</span><span>Prototype sistem informasi akademik</span></div></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
